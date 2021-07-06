@@ -23,4 +23,6 @@ initial branch : **develop**
 11. import projects from file system or archive
 화면에서 import as에 maven이 있는지 확인
 
-12
+12. java EE 화면으로 이동해서 project explorer에 import된 프로젝트 확인
+
+13. tomcat 설정
