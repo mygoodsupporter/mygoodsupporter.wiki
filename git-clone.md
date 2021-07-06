@@ -27,3 +27,9 @@ initial branch : **develop**
 12. java EE 화면으로 이동해서 project explorer에 import된 프로젝트 확인
 
 13. tomcat 설정
+
+14. merge 하기 위해 branch를 develop으로 되어있는지 확인 
+
+15.develop branch가 보이지 않으면 git으로 가서 git repositories에서 remote tracking -> branch를 찾아 우클릭 한 다음 check out- > check out as New Local Branch한 다음, 다음 화면에서 finish 누르기
+
+
