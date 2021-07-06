@@ -3,6 +3,7 @@
 3. git hub로그인 후 code로 이동해서 code에서 url복사
 
 https://github.com/https-github-com-icia-funding/funding.git
+
 4. clone Git repository 창에서 Location -> URI 에 위 복사한 주소 붙여넣기
 
 5.Authentication에서
